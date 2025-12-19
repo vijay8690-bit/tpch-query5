@@ -1,7 +1,8 @@
 # Ignore object files and binaries
-*.o
-*.out
-*.exe
-*.log
-build/
 
+build/
+*.exe
+*.o
+*.obj
+CMakeCache.txt
+CMakeFiles/
